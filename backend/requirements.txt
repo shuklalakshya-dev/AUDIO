@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+speechbrain
+torch
+torchaudio
+transformers
+numpy
+scipy
+pydantic
+soundfile
+huggingface_hub
+google-generativeai
+python-dotenv
+python-multipart

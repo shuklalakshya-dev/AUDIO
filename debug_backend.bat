@@ -1,0 +1,9 @@
+@echo off
+echo Running Backend Diagnostics...
+cd backend
+echo Installing dependencies...
+pip install -r requirements.txt
+cd ..
+echo Running check script...
+python check_backend.py
+pause
